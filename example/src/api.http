@@ -1,0 +1,4 @@
+### Get user
+
+GET https://api.example.com/users/{{id}}
+Accept: application/json
